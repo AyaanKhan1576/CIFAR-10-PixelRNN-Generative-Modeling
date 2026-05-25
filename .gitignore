@@ -1,0 +1,29 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+ENV/
+
+# Generated outputs
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+outputs/
+runs/
+
+# Dataset and archives
+data/
+data/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
